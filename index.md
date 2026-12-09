@@ -21,13 +21,16 @@ This project provides:
 ---
 
 ***BibTeX***:
-```
- @article{Liu_2025,
-  title={Spatial Intelligence in Vision-Language Models: A Comprehensive Survey},
-  url={http://dx.doi.org/10.36227/techrxiv.176231405.57942913/v2},
-  DOI={10.36227/techrxiv.176231405.57942913/v2},
-  publisher={Institute of Electrical and Electronics Engineers (IEEE)},
-  author={Liu, Disheng and Liang, Tuo and Hu, Zhe and Peng, Jierui and Lu, Yiren and Xu, Yi and Fu, Yun and Yin, Yu},
-  year={2025},
-  month=nov }
+```bibtex
+@article{liu2026spatialintelligence,
+  title   = {Spatial Intelligence in Vision-Language Models: A Comprehensive Survey},
+  author  = {Liu, Disheng and Liang, Tuo and Hu, Zhe and Peng, Jierui and Lu, Yiren and Xu, Yi and Fu, Yun and Yin, Yu},
+  journal = {Artificial Intelligence Review},
+  year    = {2026},
+  volume  = {59},
+  number  = {12},
+  pages   = {269},
+  doi     = {10.1007/s10462-026-11671-x},
+  url     = {https://doi.org/10.1007/s10462-026-11671-x}
+}
 ```
