@@ -29,7 +29,7 @@
 >Actively maintained—watch for updates, benchmark your VLM with our evaluation code, and consider starring 🌟 and sharing if helpful.
 
 This repository is the official, community-maintained resource for our survey paper:  **Spatial Intelligence in Vision-Language Models: A Comprehensive Survey**.  
-We host an official website for streamlined navigation and well-organized resources: 👉 [Website 🔗](https://dishengll.github.io/Awesome-Spatial-VLMs/)
+We host an official website for streamlined navigation and well-organized resources: 👉 [Website 🔗](https://vulab-ai.github.io/Awesome-Spatial-VLMs/)
 
 <p align="center">
   <a href="./website.png">
