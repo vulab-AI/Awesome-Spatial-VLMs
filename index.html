@@ -2,6 +2,16 @@
 <html lang="en">
 
 <head>
+  <script>
+    // This page is also served through a proxy at a path without a trailing
+    // slash; relative asset URLs only resolve correctly with one, so add it.
+    (function () {
+      var p = window.location.pathname;
+      if (!p.endsWith('/') && !/\.[a-z0-9]+$/i.test(p)) {
+        window.location.replace(p + '/' + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
   <meta charset="utf-8" />
   <meta name="google-site-verification" content="g0iBnczVNxZCqZ7YQHe7I5SUp0KKkcfxL3DwLfF5iCI" />
   <meta name="description"
