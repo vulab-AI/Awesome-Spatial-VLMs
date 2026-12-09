@@ -360,6 +360,15 @@ This repository uses the framework from our survey paper to systematically organ
 
   <!-- New paper, excluded in survey -->
   - [arXiv2026] Spa3R: Predictive Spatial Field Modeling for 3D Visual Reasoning (_Huazhong University of Science & Technology_) [[paper]](https://arxiv.org/pdf/2602.21186) [[code]](https://github.com/hustvl/Spa3R) [[checkpoint]](https://huggingface.co/hustvl/Spa3-VLM)
+
+  <!-- New paper, excluded in survey -->
+  - [ECCV2026] GeoSR: Make Geometry Matter for Spatial Reasoning (_National University of Singapore_) [[paper]](https://arxiv.org/pdf/2603.26639) [[code]](https://github.com/SuhZhang/GeoSR) [[checkpoint]](https://huggingface.co/SuhZhang/GeoSR-Model);
+
+  <!-- New paper, excluded in survey -->
+  - [ECCV2026] Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding (_Huazhong University of Science and Technology_) [[paper]](https://arxiv.org/pdf/2603.19235) [[code]](https://github.com/H-EmbodVis/VEGA-3D);
+
+  <!-- New paper, excluded in survey -->
+  - [NeurIPS2026] Beyond Single Expert: Harmonizing Diverse Visual Priors in MLLMs for Spatial Understanding (_The University of Hong Kong_) [[paper]](https://arxiv.org/pdf/2607.15054) [[code]](https://github.com/Visual-AI/ViPS) [[checkpoint]](https://huggingface.co/leeiioolin/ViPS);
 </details>
 
 <a id="scene-level-information--ego-centric"></a>
