@@ -337,6 +337,9 @@ This repository uses the framework from our survey paper to systematically organ
   <!-- New paper, excluded in survey -->
   - [Arxiv2025] 3D Aware Region Prompted Vision Language Model (_UC San Diego_) [[paper]](https://arxiv.org/pdf/2509.13317);
     <!-- leveraging depth for training a position embedding -->
+
+  <!-- New paper, excluded in survey -->
+  - [SIGGRAPHAsia2026] GALA: Geometry-Aware Language Model for Controllable Object Arrangement (_USTC & Tencent_) [[paper]](https://arxiv.org/abs/2610.28280) [[code]](https://github.com/xccElephant/GALA) [[checkpoint]](https://huggingface.co/ChuchengXiang/GALA-0.7B);
     </details>
 
 <a id="implicit-3d-from-egocentric-views"></a>
