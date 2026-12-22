@@ -208,6 +208,8 @@ This repository uses the framework from our survey paper to systematically organ
   <!-- New paper, excluded in survey -->
   - [AAAI2026] SIFThinker: Spatially-Aware Image Focus for Visual Reasoning (_Tsinghua University_) [[paper]](https://arxiv.org/pdf/2508.06259) [[code]](https://github.com/zhangquanchen/SIFThinker?tab=readme-ov-file);
     <!-- ![RL-based](https://img.shields.io/badge/RL--based-blue?) -->
+
+  - [arXiv2026] Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model (_Stanford University_) [[paper]](https://arxiv.org/abs/2610.32177) [[project]](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) [[GitHub]](https://github.com/neuroailab/psi-0.6);
     </details>
 
 <a id="architectural-enhancements"></a>
