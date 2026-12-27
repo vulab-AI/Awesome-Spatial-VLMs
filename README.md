@@ -140,6 +140,7 @@ This repository uses the framework from our survey paper to systematically organ
   - [CVPR2025] SeeGround: See and Ground for Zero-Shot Open-Vocabulary 3D Visual Grounding (_HKUST(GZ)_) [[paper]](https://arxiv.org/pdf/2412.04383) [[code]](https://github.com/iris0329/SeeGround);
   - [arXiv2026] CoV: Chain-of-View Prompting for Spatial Reasoning (_Zhejiang University_) [[paper]](https://arxiv.org/pdf/2601.05172) [[code]](https://github.com/ziplab/CoV?tab=readme-ov-file);
   - [arXiv2026] Reasoning with Image Generation (_TU Darmstadt & hessian.AI_) [[paper]](https://arxiv.org/abs/2609.16409) [[project]](https://hector.gr/reimagin/);
+  - [NeurIPS2026] Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines (_Hong Kong Baptist University & ByteDance Seed_) [[paper]](https://arxiv.org/pdf/2611.11344) [[code]](https://github.com/tmlr-group/Spatial-Harness) [[project]](https://spatial-harness.github.io/);
 
 
 </details>
