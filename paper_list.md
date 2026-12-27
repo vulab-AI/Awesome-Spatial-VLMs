@@ -182,6 +182,8 @@
 
 - [NeurIPS2025]; SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models (Zhejiang University) [[paper]](https://arxiv.org/pdf/2509.17664) [[code]](https://github.com/cpystan/SD-VLM) [[checkpoint]](https://huggingface.co/cpystan/SD-VLM-7B);
 
+- [SIGGRAPHAsia2026]; GALA: Geometry-Aware Language Model for Controllable Object Arrangement (USTC & Tencent) [[paper]](https://arxiv.org/abs/2610.28280) [[code]](https://github.com/xccElephant/GALA) [[checkpoint]](https://huggingface.co/ChuchengXiang/GALA-0.7B);
+
 --------
 
 #### Implicit 3D from Egocentric Views
